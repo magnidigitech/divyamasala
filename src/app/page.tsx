@@ -55,9 +55,8 @@ export default function Home() {
         </div>
 
         {/* Large Main Statement */}
-        <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-espresso sm:text-6xl lg:text-7xl">
+        <h1 className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-espresso sm:text-6xl lg:text-7xl">
           We&apos;re Updating Our Website
-          <span className="mt-2 block italic text-crimson">Coming Soon</span>
         </h1>
 
         {/* Short reassuring line */}

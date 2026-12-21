@@ -18,9 +18,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Divya Masala — Website Updating | Coming Soon",
+  title: "Divya Masala — We're Updating Our Website",
   description:
-    "Divya Masala's online spice store is currently being updated. Authentic ground spices, signature blends, and fresh kitchen essentials are coming soon.",
+    "Divya Masala's website is currently being updated. Thank you for your patience — we will be back online shortly.",
 };
 
 export default function RootLayout({
